@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Démonstration interactive des thèmes Élan Senior.">
+  <title>Élan Senior — Démo interactive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="theme-graphite">
+  <div class="demo-toolbar">
+    <div class="demo-title">Élan Senior <span>démo interactive</span></div>
+    <div class="theme-switcher" aria-label="Choisir un thème">
+      <button class="theme-button active" data-theme="graphite">Graphite & Champagne</button>
+      <button class="theme-button" data-theme="plum">Ivoire & Prune</button>
+      <button class="theme-button" data-theme="slate">Sable & Bleu Ardoise</button>
+      <button class="theme-button" data-theme="sage">Noir Doux & Sauge</button>
+    </div>
+    <div class="view-switcher">
+      <button class="view-button active" data-view="home">Vitrine</button>
+      <button class="view-button" data-view="client">Client</button>
+      <button class="view-button" data-view="admin">Admin</button>
+    </div>
+  </div>
+
+  <div id="view-home" class="view active">
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="#" class="logo" data-view="home" aria-label="Élan Senior — accueil">
+          <span class="logo-symbol" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21V10"/><path d="M12 13C7 13 4 10 4 5c5 0 8 3 8 8Z"/><path d="M12 10c0-4 3-7 8-7 0 5-3 8-8 8"/></svg>
+          </span>
+          <span class="logo-copy"><strong>Élan Senior</strong><small>Bouger, partager, s’épanouir</small></span>
+        </a>
+        <nav class="main-nav">
+          <a href="#packs">Les packs</a><a href="#preview">Aperçu</a><a href="#method">La méthode</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions"><button class="button button-ghost" data-view="client">Espace client</button><button class="button button-primary demo-action">Demander une démo</button></div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Plateforme conçue pour les établissements seniors</span>
+            <h1>Des packs vidéo pour faire bouger les seniors <em>en toute simplicité</em></h1>
+            <p>Des séances de danse, de mobilité et de bien-être prêtes à diffuser pour animer le quotidien des résidents en EHPAD, maisons de retraite et résidences seniors.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#packs">Découvrir les packs <span>→</span></a><button class="button button-ghost demo-action">Voir une démonstration</button></div>
+            <div class="hero-points"><span>✓ Séances adaptées</span><span>✓ Prêtes à diffuser</span><span>✓ Accès sécurisé</span></div>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.pexels.com/photos/7551668/pexels-photo-7551668.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Seniors participant à une séance de mouvement" onerror="this.src='https://images.pexels.com/photos/3768126/pexels-photo-3768126.jpeg?auto=compress&cs=tinysrgb&w=1600'">
+            <span class="theme-name" id="theme-name">Graphite & Champagne</span>
+            <div class="floating-card"><strong>Une séance prête en quelques clics</strong><p>Choisissez un pack, lancez la vidéo, accompagnez le groupe.</p><div><span>20 séances</span><span>15–30 min</span><span>2 niveaux</span></div></div>
+          </div>
+        </section>
+
+        <section class="benefit-bar">
+          <article><i>♿</i><div><strong>Adapté aux seniors</strong><small>Assis, debout ou avec appui</small></div></article>
+          <article><i>▶</i><div><strong>Clé en main</strong><small>Des séances prêtes à diffuser</small></div></article>
+          <article><i>🔒</i><div><strong>Accès sécurisé</strong><small>Une bibliothèque par établissement</small></div></article>
+          <article><i>☎</i><div><strong>Accompagnement</strong><small>Prise en main et support</small></div></article>
+        </section>
+
+        <section class="content-section" id="packs">
+          <div class="section-heading"><div><span class="section-kicker">Catalogue de démonstration</span><h2>Des programmes adaptés à chaque besoin</h2></div><p>Les titres, contenus et tarifs sont fictifs. Ils illustrent le futur parcours de vente et de consultation.</p></div>
+          <div class="pack-grid">
+            <article class="pack-card"><div class="pack-image"><img src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""><span>Mouvement doux</span></div><div class="pack-copy"><h3>Élan Vitalité</h3><p>Mobilité, souplesse et réveil corporel pour entretenir le bien-être quotidien.</p><footer><b>20 séances · 15–30 min</b><button class="round-button pack-open">→</button></footer></div></article>
+            <article class="pack-card"><div class="pack-image"><img src="https://images.pexels.com/photos/7551751/pexels-photo-7551751.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""><span>Danse & rythme</span></div><div class="pack-copy"><h3>Élan Danse</h3><p>Des chorégraphies accessibles pour stimuler énergie et coordination.</p><footer><b>16 séances · 20–35 min</b><button class="round-button pack-open">→</button></footer></div></article>
+            <article class="pack-card"><div class="pack-image"><img src="https://images.pexels.com/photos/3768126/pexels-photo-3768126.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""><span>Équilibre</span></div><div class="pack-copy"><h3>Élan Équilibre</h3><p>Des mouvements progressifs pour travailler posture et confiance.</p><footer><b>18 séances · 15–25 min</b><button class="round-button pack-open">→</button></footer></div></article>
+            <article class="pack-card"><div class="pack-image"><img src="https://images.pexels.com/photos/6111585/pexels-photo-6111585.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""><span>Respiration</span></div><div class="pack-copy"><h3>Élan Sérénité</h3><p>Respiration, détente et retour au calme pour finir en douceur.</p><footer><b>12 séances · 10–20 min</b><button class="round-button pack-open">→</button></footer></div></article>
+          </div>
+        </section>
+
+        <section class="preview" id="preview">
+          <div class="preview-copy"><span class="section-kicker">Aperçu d’une séance</span><h2>Voir, c’est déjà vouloir bouger.</h2><p>Une expérience épurée pour permettre à l’animateur de lancer une activité rapidement depuis un ordinateur ou une tablette.</p><ul><li>Échauffement progressif</li><li>Consignes visuelles et orales</li><li>Variantes assises et debout</li><li>Retour au calme guidé</li></ul></div>
+          <div class="video-preview"><img src="https://images.pexels.com/photos/7551751/pexels-photo-7551751.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Aperçu d’une séance vidéo"><button class="play-button" id="play-button" aria-label="Lire l’aperçu">▶</button><div class="video-footer"><div class="video-progress"><span></span></div><p><b>Élan Danse — séance 04</b><span>08:15 / 22:10　⚙　⛶</span></p></div></div>
+        </section>
+
+        <section class="content-section" id="method">
+          <div class="section-heading"><div><span class="section-kicker">Parcours utilisateur</span><h2>Simple pour les équipes, clair pour la direction</h2></div><p>Une vitrine commerciale premium reliée à une bibliothèque privée réellement pratique.</p></div>
+          <div class="steps"><article><span>01</span><h3>Choisir un pack</h3><p>Comparer les objectifs, niveaux, durées et vidéos incluses.</p></article><article><span>02</span><h3>Commander en ligne</h3><p>Paiement sécurisé, confirmation et activation de l’accès.</p></article><article><span>03</span><h3>Lancer une séance</h3><p>Retrouver les vidéos achetées et les diffuser sur grand écran.</p></article></div>
+        </section>
+
+        <section class="quote-section"><blockquote>« Une belle interface doit donner confiance à la direction et faire gagner du temps aux équipes sur le terrain. »<small>Principe de conception — texte de démonstration</small></blockquote><div><strong>3 min</strong><span>pour retrouver et lancer une séance adaptée.</span></div></section>
+
+        <section class="final-cta" id="contact"><div><span class="section-kicker">Présentation personnalisée</span><h2>Choisissons l’univers qui correspond au projet.</h2><p>Le thème retenu servira de base au site et aux espaces privés de production.</p></div><button class="button button-accent demo-action">Planifier une présentation →</button></section>
+      </main>
+
+      <footer class="site-footer"><div class="logo-copy"><strong>Élan Senior</strong><small>Nom de travail</small></div><p>Démo de conception : aucune commande réelle et aucune donnée personnelle enregistrée.</p></footer>
+    </div>
+  </div>
+
+  <div id="view-client" class="view dashboard-view">
+    <div class="dashboard-shell">
+      <aside class="sidebar"><h2>Élan Senior</h2><small>ESPACE CLIENT</small><nav><button class="active">⌂ Tableau de bord</button><button>▦ Mes packs</button><button>▶ Mes vidéos</button><button>↻ Reprendre une séance</button><button>▤ Mes commandes</button><button>⚙ Mon compte</button></nav><p>Résidence Les Tilleuls<br><small>Compte de démonstration</small></p></aside>
+      <main class="dashboard-main">
+        <header class="dashboard-header"><div><h1>Bonjour Claire 👋</h1><p>Retrouvez vos programmes et reprenez votre dernière séance.</p></div><span class="avatar">CM</span></header>
+        <div class="metrics"><article><small>Packs actifs</small><strong>3</strong></article><article><small>Vidéos disponibles</small><strong>54</strong></article><article><small>Séances ce mois</small><strong>27</strong></article><article><small>Temps diffusé</small><strong>11 h</strong></article></div>
+        <div class="dashboard-grid"><section class="panel"><h3>Mes packs</h3><div class="mini-packs"><article><img src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=500" alt=""><b>Élan Vitalité</b><small>20 séances · actif</small></article><article><img src="https://images.pexels.com/photos/7551751/pexels-photo-7551751.jpeg?auto=compress&cs=tinysrgb&w=500" alt=""><b>Élan Danse</b><small>16 séances · actif</small></article><article><img src="https://images.pexels.com/photos/3768126/pexels-photo-3768126.jpeg?auto=compress&cs=tinysrgb&w=500" alt=""><b>Élan Équilibre</b><small>18 séances · actif</small></article></div></section><aside class="panel progress-panel"><h3>Objectif mensuel</h3><div class="progress-circle"><span><b>76%</b><small>réalisé</small></span></div></aside></div>
+        <section class="panel resume-panel"><img src="https://images.pexels.com/photos/7551668/pexels-photo-7551668.jpeg?auto=compress&cs=tinysrgb&w=600" alt=""><div><h3>Mobilité des épaules — séance 03</h3><p>Élan Vitalité · niveau doux · position assise · 18 minutes</p><button class="button button-primary demo-action">Reprendre à 08:42 ▶</button></div></section>
+      </main>
+    </div>
+  </div>
+
+  <div id="view-admin" class="view dashboard-view">
+    <div class="dashboard-shell">
+      <aside class="sidebar"><h2>Élan Senior</h2><small>ADMINISTRATION</small><nav><button class="active">⌂ Tableau de bord</button><button>▦ Packs</button><button>▶ Vidéos</button><button>♙ Clients</button><button>▤ Commandes</button><button>€ Paiements</button><button>◫ Contenus du site</button><button>⚙ Paramètres</button></nav><p>Mode démonstration<br><small>Aucune donnée réelle</small></p></aside>
+      <main class="dashboard-main">
+        <header class="dashboard-header"><div><h1>Tableau de bord</h1><p>Vue générale de l’activité commerciale et des contenus.</p></div><span class="avatar">CM</span></header>
+        <div class="metrics"><article><small>Chiffre d’affaires</small><strong>4 280 €</strong></article><article><small>Commandes</small><strong>56</strong></article><article><small>Clients actifs</small><strong>42</strong></article><article><small>Vidéos publiées</small><strong>68</strong></article></div>
+        <div class="dashboard-grid admin-grid"><section class="panel"><h3>Ventes — 8 dernières semaines</h3><div class="bars"><i style="height:28%"></i><i style="height:43%"></i><i style="height:38%"></i><i style="height:58%"></i><i style="height:54%"></i><i style="height:73%"></i><i style="height:67%"></i><i style="height:92%"></i></div></section><section class="panel"><h3>Commandes récentes</h3><div class="orders"><p><b>Résidence Les Tilleuls</b><span>89 €</span><em>Payée</em></p><p><b>EHPAD du Parc</b><span>99 €</span><em>Payée</em></p><p><b>Maison Saint-Louis</b><span>89 €</span><em>Payée</em></p><p><b>Résidence Horizon</b><span>79 €</span><em>Payée</em></p></div></section></div>
+        <div class="dashboard-grid admin-bottom"><section class="panel"><h3>Créer ou modifier un pack</h3><div class="form-grid"><label>Titre<input value="Élan Vitalité"></label><label>Prix<input value="89,00 €"></label><label>Niveau<select><option>Doux / débutant</option></select></label><label>Accès<select><option>12 mois</option></select></label></div><button class="button button-primary demo-action">Enregistrer</button></section><section class="panel"><h3>Contenus à finaliser</h3><div class="tasks"><p><b>Élan Danse</b><span>2 miniatures</span><em>À traiter</em></p><p><b>Élan Sérénité</b><span>1 sous-titre</span><em>À traiter</em></p><p><b>Page méthode</b><span>Texte juridique</span><em>Brouillon</em></p></div></section></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal" id="pack-modal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="modal-close">×</button><img src="https://images.pexels.com/photos/7551751/pexels-photo-7551751.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><div><span class="section-kicker">Danse & coordination</span><h2>Élan Danse</h2><p>Un programme joyeux et progressif pour stimuler l’énergie, le rythme et les interactions du groupe.</p><ul><li>16 séances guidées</li><li>Deux niveaux de difficulté</li><li>Variantes assises et debout</li><li>Accès privé pendant 12 mois</li></ul><footer><strong>99 € HT</strong><button class="button button-primary demo-action">Simuler l’achat →</button></footer><small>Prix et contenus fictifs.</small></div></div></div>
+  <div class="toast" id="toast">Fonction simulée dans la démonstration.</div>
+  <script src="./app.js"></script>
+</body>
+</html>
